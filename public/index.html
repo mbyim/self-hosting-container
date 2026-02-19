@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Self-Hosted Services</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container { max-width: 600px; width: 100%; padding: 2rem; }
+        h1 { font-size: 1.8rem; margin-bottom: 0.25rem; color: #f8fafc; text-align: center; }
+        .subtitle { color: #94a3b8; margin-bottom: 2rem; text-align: center; }
+        .services { display: grid; gap: 1rem; }
+        .service {
+            display: block;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 1.25rem;
+            text-decoration: none;
+            color: inherit;
+            transition: border-color 0.2s;
+        }
+        .service:hover { border-color: #60a5fa; }
+        .service h2 { font-size: 1.1rem; color: #f8fafc; margin-bottom: 0.25rem; }
+        .service p { font-size: 0.875rem; color: #94a3b8; }
+        .footer { margin-top: 2rem; text-align: center; font-size: 0.8rem; color: #475569; }
+        .footer a { color: #475569; text-decoration: none; }
+        .footer a:hover { color: #64748b; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Self-Hosted Services</h1>
+        <p class="subtitle">Your private service hub</p>
+        <div class="services">
+            <a href="/translate/" class="service">
+                <h2>LibreTranslate</h2>
+                <p>Free and open-source machine translation API</p>
+            </a>
+            <!-- Add more services here:
+            <a href="/search/" class="service">
+                <h2>SearXNG</h2>
+                <p>Privacy-respecting metasearch engine</p>
+            </a>
+            -->
+        </div>
+        <p class="footer"><a href="/health">health check</a></p>
+    </div>
+</body>
+</html>

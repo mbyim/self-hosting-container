@@ -1,0 +1,10 @@
+.git
+result
+result-*
+.direnv
+.env
+*.swp
+*.swo
+*~
+.DS_Store
+README.md
